@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Biodata Mahasiswa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f6f9;
+        }
+
+        .container {
+            width: 800px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            border: 3px solid black;
+        }
+
+        h2 {
+            text-align: center;
+            padding: 10px;
+            margin: 0;
+        }
+
+        .foto {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .foto img {
+            width: 130px;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 2px solid #333;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td {
+            border: 2px solid black;
+            padding: 8px;
+        }
+
+        .label {
+            background-color: #b7e3ee;
+            font-weight: bold;
+            width: 150px;
+        }
+
+        .sub-label {
+            background-color: #d7f1f7;
+            font-weight: bold;
+            width: 150px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 10px;
+            font-size: 13px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Biodata</h2>
+
+    <div class="foto">
+        <img src="foto-saya.jpg" alt="Foto Profil">
+    </div>
+
+    <table>
+        <tr>
+            <td class="label">Nama Depan</td>
+            <td>Muhammad</td>
+            <td class="label">Nama Belakang</td>
+            <td>Arsyad</td>
+        </tr>
+
+        <tr>
+            <td class="label">Tempat Lahir</td>
+            <td>Tabalong</td>
+            <td class="label">Tanggal Lahir</td>
+            <td>05 September 2005</td>
+        </tr>
+
+        <tr>
+            <td class="label" rowspan="4">Alamat</td>
+            <td class="sub-label">Jalan</td>
+            <td colspan="2">Jl. Hasan Basri</td>
+        </tr>
+
+        <tr>
+            <td class="sub-label">Kelurahan</td>
+            <td colspan="2">Alalak Utara</td>
+        </tr>
+
+        <tr>
+            <td class="sub-label">Kecamatan</td>
+            <td colspan="2">Banjarmasin Utara</td>
+        </tr>
+
+        <tr>
+            <td class="sub-label">Kota/Kab</td>
+            <td colspan="2">Kota Banjarmasin</td>
+        </tr>
+
+        <tr>
+            <td class="label">Fakultas</td>
+            <td>Teknologi Informasi</td>
+            <td class="label">Prodi</td>
+            <td>Teknik Informatika</td>
+        </tr>
+    </table>
+
+    <div class="footer">
+        © 2026 | Biodata Mahasiswa
+    </div>
+</div>
+
+</body>
+</html>
